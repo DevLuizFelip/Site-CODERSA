@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { metadata, siteOrigin } from '../src/site/content.js';
-const expectedRoutes = ['/', '/servicos', '/servicos/blueprint', '/processo', '/portfolio', '/sobre', '/contato'];
+const expectedRoutes = ['/', '/servicos', '/servicos/blueprint', '/processo', '/portfolio', '/sobre', '/contato', '/community'];
 test('all institutional pages have route-specific initial HTML and metadata', async () => {
   assert.deepEqual(Object.keys(metadata).sort(), [...expectedRoutes].sort());
   const titles = new Set();

@@ -8,6 +8,7 @@ import BlueprintPage from './pages/BlueprintPage';
 import AboutPage from './pages/AboutPage';
 import ProcessPage from './pages/ProcessPage';
 import PortfolioPage from './pages/PortfolioPage';
+import CommunityPage from './pages/CommunityPage';
 import ContactPage from './pages/ContactPage';
 import { ThemeProvider } from './context/ThemeContext';
 const LeaveReviewPage = lazy(() => import('./pages/LeaveReviewPage'));
@@ -25,7 +26,7 @@ export default function App() {
   return <ThemeProvider><Toaster position="top-right"/><Suspense fallback={<p className="route-loading" role="status">Carregando…</p>}><Routes>
     <Route path="/" element={<Layout/>}>
       <Route path="servicos/blueprint" element={<BlueprintPage/>}/>
-      <Route index element={<HomePage/>}/><Route path="servicos" element={<ServicesPage/>}/><Route path="sobre" element={<AboutPage/>}/><Route path="processo" element={<ProcessPage/>}/><Route path="portfolio" element={<PortfolioPage/>}/><Route path="contato" element={<ContactPage/>}/><Route path="avaliar" element={<LeaveReviewPage/>}/>
+      <Route index element={<HomePage/>}/><Route path="community" element={<CommunityPage/>}/><Route path="servicos" element={<ServicesPage/>}/><Route path="sobre" element={<AboutPage/>}/><Route path="processo" element={<ProcessPage/>}/><Route path="portfolio" element={<PortfolioPage/>}/><Route path="contato" element={<ContactPage/>}/><Route path="avaliar" element={<LeaveReviewPage/>}/>
       <Route path="*" element={<section className="section-pad"><h1>Página não encontrada.</h1><p>Use a navegação para encontrar as soluções ou entrar em contato.</p></section>}/>
     </Route>
     <Route element={<AuthLayout/>}><Route path="/login" element={<LoginPage/>}/><Route element={<ProtectedRoute/>}><Route path="/admin" element={<DashboardLayout/>}><Route index element={<DashboardHome/>}/><Route path="contatos" element={<ContactsPage/>}/><Route path="projetos" element={<ProjectsPage/>}/><Route path="avaliacoes" element={<TestimonialsPage/>}/><Route path="seguranca" element={<SecurityPage/>}/></Route></Route></Route>

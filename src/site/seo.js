@@ -1,6 +1,6 @@
 import { metadata, siteOrigin, offers } from './content.js';
 import { channels } from './channels.js';
-const names={'/servicos':'Soluções','/servicos/blueprint':'CODERSA Blueprint','/processo':'Como funciona','/portfolio':'Resultados','/sobre':'Sobre','/contato':'Contato'};
+const names={'/servicos':'Soluções','/servicos/blueprint':'CODERSA Blueprint','/processo':'Como funciona','/portfolio':'Resultados','/sobre':'Sobre','/contato':'Contato','/community':'Codersa Community'};
 export function structuredData(route){
  const info=metadata[route];if(!info)return null;
  const organization={'@type':'Organization','@id':siteOrigin+'/#organization',name:'CODERSA',url:siteOrigin+'/',logo:siteOrigin+'/brand/logo-blue.svg',email:channels.email,description:'Engenharia de software, automação e inteligência artificial aplicada a processos empresariais.'};

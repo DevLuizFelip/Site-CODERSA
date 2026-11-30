@@ -14,16 +14,10 @@ export default function HomePage(){return <div className="editorial-home">
   <p className="ed-index">05 / CODERSA COMMUNITY</p>
   <div className="ed-section-content">
     <h2 id="community-title">Tecnologia a serviço<br/><em>da nossa comunidade.</em></h2>
-    <div className="ed-about">
-      <p>Ajudar quem está perto é um princípio da Codersa. Em Osasco e na Grande São Paulo, queremos colocar nosso trabalho de engenharia à disposição de ONGs, igrejas, coletivos de bairro, pequenos produtores e trabalhadores autônomos.</p>
-      <div><p>Conte uma tarefa que hoje toma tempo de quem atende a comunidade. Podemos desenhar juntos um projeto voluntário, com uma entrega que a equipe consiga testar na própria rotina.</p>
-        <a className="ed-inline" href={'mailto:'+channels.email+'?subject=Codersa%20Community%20%E2%80%94%20proposta%20de%20piloto'}>Propor um piloto comunitário <Arrow/></a>
-      </div>
-    </div>
-    <p className="ed-blueprint-copy">Conheça o Elo Beta, nossa demonstração para igrejas. A secretaria publica avisos e organiza cultos, e os membros consultam a agenda e se inscrevem em eventos. O Pix desta versão é simulado.</p>
-    <a className="ed-inline" href="https://elo-codersa-community.luicostasantana.chatgpt.site">Experimentar o Elo Beta <Arrow/></a>
+    <p className="ed-blueprint-copy">O braço comunitário da Codersa desenvolve projetos voluntários de tecnologia com organizações e iniciativas locais.</p>
+    <Link className="ed-primary" to="/community">Conheça a Codersa Community</Link>
   </div>
 </section>
 <section className="ed-section ed-contact" id="contato"><p className="ed-index">06 / VAMOS CONVERSAR</p><div className="ed-section-content"><h2>O próximo passo<br/><em>começa com uma conversa.</em></h2><p>Conte o que você quer melhorar ou construir.<br/>Vamos encontrar um caminho a partir daí.</p><ContactLink source="home-contact" className="ed-primary">Conte seu projeto</ContactLink><a className="ed-email" href={'mailto:'+channels.email}>{channels.email} <Arrow/></a></div></section>
-<nav className="ed-directory" aria-label="Mais sobre a Codersa"><span>CONTINUE EXPLORANDO</span><a href="#community">Codersa Community <Arrow/></a><Link to="/servicos">Soluções <Arrow/></Link><Link to="/portfolio">Resultados e demonstrações <Arrow/></Link><Link to="/sobre">Sobre a Codersa <Arrow/></Link><Link to="/servicos/blueprint">Blueprint <Arrow/></Link></nav>
+<nav className="ed-directory" aria-label="Mais sobre a Codersa"><span>CONTINUE EXPLORANDO</span><Link to="/community">Codersa Community <Arrow/></Link><Link to="/servicos">Soluções <Arrow/></Link><Link to="/portfolio">Resultados e demonstrações <Arrow/></Link><Link to="/sobre">Sobre a Codersa <Arrow/></Link><Link to="/servicos/blueprint">Blueprint <Arrow/></Link></nav>
 </div>}

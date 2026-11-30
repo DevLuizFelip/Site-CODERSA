@@ -1,10 +1,12 @@
 export const siteOrigin = 'https://www.codersa.com.br';
+export const communityLink = { path: '/community', label: 'Codersa Community' };
 export const navigation = [
   { path: '/servicos', label: 'Soluções' },
   { path: '/servicos/blueprint', label: 'Blueprint' },
   { path: '/processo', label: 'Como funciona' },
   { path: '/portfolio', label: 'Resultados' },
   { path: '/sobre', label: 'Sobre' },
+  communityLink,
   { path: 'https://codersa-crm.luicostasantana.chatgpt.site/projeto?origem=site', label: 'Contato', external: true },
 ];
 export const metadata = {
@@ -14,6 +16,7 @@ export const metadata = {
   '/servicos/blueprint': { title: 'CODERSA Blueprint | Especificação e arquitetura de software e IA', description: 'Transforme sua ideia em requisitos, arquitetura e plano técnico. Contrate CODERSA Blueprint independentemente do desenvolvimento, com escopo definido.' },
   '/portfolio': { title: 'Resultados e demonstração de fluxo | CODERSA', description: 'Explore uma demonstração identificada de operação conectada e os projetos disponibilizados no portfólio da CODERSA.' },
   '/sobre': { title: 'Sobre a CODERSA | Inteligência aplicada ao trabalho real', description: 'Conheça a proposta da CODERSA: desenvolver e operar software e IA para processos empresariais claros, conectados e eficientes.' },
+  '/community': { title: 'Codersa Community | Projetos de tecnologia para a comunidade', description: 'Conheça o braço comunitário da Codersa e proponha um projeto voluntário de tecnologia para sua ONG, igreja ou iniciativa local.' },
   '/contato': { title: 'Mapear meu processo | Contato CODERSA', description: 'Descreva seu processo, os sistemas envolvidos e onde o trabalho precisa avançar. Inicie uma conversa com a CODERSA.' },
 };
 export const offers = [

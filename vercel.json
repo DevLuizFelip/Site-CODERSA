@@ -7,6 +7,7 @@
     { "source": "/processo", "destination": "/processo/index.html" },
     { "source": "/portfolio", "destination": "/portfolio/index.html" },
     { "source": "/sobre", "destination": "/sobre/index.html" },
+    { "source": "/community", "destination": "/community/index.html" },
     { "source": "/contato", "destination": "/contato/index.html" },
     { "source": "/login", "destination": "/spa.html" },
     { "source": "/avaliar", "destination": "/spa.html" },

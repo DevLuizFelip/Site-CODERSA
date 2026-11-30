@@ -21,3 +21,15 @@
 @media(max-width:760px){.public-site .site-header{padding:18px 24px}.public-site .site-header .header-contact{display:none}.public-site .client-hero{grid-template-columns:1fr;padding-top:45px;gap:30px}.public-site .client-hero h1{font-size:clamp(45px,10.5vw,72px);letter-spacing:-.06em}.public-site .client-hero h1 em{white-space:normal}.public-site .client-hero .eyebrow{font-size:8px;line-height:1.6}.public-site .client-lead{font-size:15px}.public-site .client-actions{gap:18px}.public-site .client-actions .button{font-size:13px}.public-site .client-actions .text-link{font-size:12px}.public-site .operation-visual{padding:24px}.public-site .operation-title{font-size:30px;margin-top:28px}.public-site .operation-row strong{font-size:12px}.public-site .operation-row small{font-size:10px}.public-site .operation-state{display:block}.public-site .client-hero-bottom{margin:0;font-size:8px;letter-spacing:.04em;align-items:center}.client-hero-bottom>span:last-child{text-align:right;max-width:110px}.public-site .client-section-heading{display:block;margin-bottom:30px}.public-site .client-section-heading>p,.public-site .client-section-heading>.text-link{margin-top:24px;font-size:13px}.public-site .client-section-heading h2,.public-site .client-blueprint h2{font-size:36px}.public-site .solution-grid{gap:14px}.public-site .solution-tile{padding:22px}.public-site .solution-tile .tile-pain{min-height:0}.public-site .client-blueprint{grid-template-columns:1fr;gap:40px}.public-site .blueprint-paper{transform:none}.public-site .client-steps{grid-template-columns:1fr;gap:22px}.public-site .client-steps h3{margin:15px 0 10px}.public-site .client-steps p{max-width:none}.public-site .tile-index{margin-bottom:20px}}
 @media(max-width:480px){.public-site .solution-grid{grid-template-columns:1fr}.public-site .operation-visual{padding:20px}.public-site .operation-board{padding:16px}.public-site .operation-state{display:none}.public-site .client-hero .client-actions{align-items:flex-start;flex-direction:column}.public-site .blueprint-paper{padding:24px}.public-site .visual-label{font-size:7px}}
 @media(prefers-reduced-motion:reduce){.public-site .solution-tile:hover,.public-site .button:hover{transform:none}}
+
+.public-site .site-header nav .header-community {
+  color: var(--blue);
+  font-weight: 750;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: 8px 11px;
+  white-space: nowrap;
+}
+.public-site .site-header nav .header-community[aria-current='page'] {
+  background: color-mix(in srgb, var(--blue) 12%, var(--paper));
+}
