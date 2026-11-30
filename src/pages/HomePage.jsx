@@ -14,7 +14,7 @@ export default function HomePage(){return <div className="editorial-home">
   <p className="ed-index">05 / CODERSA COMMUNITY</p>
   <div className="ed-section-content">
     <h2 id="community-title">Tecnologia a serviço<br/><em>da nossa comunidade.</em></h2>
-    <p className="ed-blueprint-copy">O braço comunitário da Codersa desenvolve projetos voluntários de tecnologia com organizações e iniciativas locais.</p>
+    <p className="ed-blueprint-copy">O braço comunitário da Codersa desenvolve projetos voluntários de tecnologia com organizações e iniciativas comunitárias de qualquer região.</p>
     <Link className="ed-primary" to="/community">Conheça a Codersa Community</Link>
   </div>
 </section>

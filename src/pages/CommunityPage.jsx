@@ -88,7 +88,7 @@ export default function CommunityPage() {
       <div>
         <p className="community-label">Codersa Community</p>
         <h1 id="community-heading">Tecnologia a serviço <em>da nossa comunidade.</em></h1>
-        <p>A Codersa Community é o braço comunitário da Codersa. Queremos colocar nosso trabalho de engenharia à disposição de quem cuida das pessoas em Osasco e na Grande São Paulo.</p>
+        <p>A Codersa Community é o braço comunitário da Codersa. Colocamos nossa experiência em engenharia à disposição de quem cuida de pessoas e transforma comunidades, em qualquer região.</p>
         <a href="#propor-projeto" className="community-button">Propor um projeto</a>
       </div>
       <div className="community-brand-panel" aria-hidden="true"><BrandMark /></div>
@@ -96,7 +96,7 @@ export default function CommunityPage() {
 
     <section className="community-ideas" aria-labelledby="community-ideas-heading">
       <h2 id="community-ideas-heading">O que podemos construir juntos</h2>
-      <p>Trabalhamos com ONGs, igrejas, coletivos de bairro e outras iniciativas locais a partir de um desafio real da equipe.</p>
+      <p>Trabalhamos com ONGs, igrejas, coletivos de bairro e outras iniciativas comunitárias a partir de um desafio real da equipe.</p>
       <ul>{ideas.map(([title, description]) => <li key={title}><h3>{title}</h3><p>{description}</p></li>)}</ul>
       <div className="community-pilot">
         <div><h3>Elo Beta</h3><p>Veja nosso protótipo para igrejas com mural de avisos, agenda e inscrição em eventos. O Pix é simulado.</p></div>
