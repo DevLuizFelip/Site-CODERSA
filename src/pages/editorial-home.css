@@ -5,3 +5,18 @@
 .ed-process{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;list-style:none;padding:0;margin:0 0 20px}.ed-process li>span{color:var(--blue);font-size:10px}.public-site .ed-process h3{font-size:19px;font-weight:500;margin:20px 0 12px;letter-spacing:-.03em}.public-site .ed-process p{font-size:12px;color:var(--muted);line-height:1.8}.ed-questions{margin-top:30px}.ed-questions details{border-top:1px solid var(--line);padding:20px 0}.ed-questions details:last-child{border-bottom:1px solid var(--line)}.ed-questions summary{font-size:13px;cursor:pointer;line-height:1.7}.public-site .ed-questions p{font-size:13px;color:var(--muted);line-height:1.8;max-width:650px;margin-bottom:0}.public-site .ed-contact{padding-bottom:75px}.public-site .ed-contact h2{font-size:clamp(32px,3.7vw,52px)}.public-site .ed-contact>div>p{color:var(--muted);font-size:14px;margin:0 0 25px}.public-site .ed-email{display:flex;gap:20px;align-items:center;width:fit-content;max-width:100%;font-size:14px;margin-top:28px;overflow-wrap:anywhere;color:var(--muted)}.public-site .ed-email:hover{color:var(--blue)}.ed-directory{display:flex;align-items:center;gap:24px;border-top:1px solid var(--line);padding:24px 0;flex-wrap:wrap}.ed-directory>span{font-size:8px;letter-spacing:.08em;color:var(--muted);margin-right:auto}.ed-directory>a{display:flex;align-items:center;gap:9px;font-size:10px;color:var(--ink)}.public-site .site-footer{border-top:1px solid var(--line)}
 @media(max-width:850px){.editorial-home{padding:0 24px}.public-site .ed-hero{padding-top:40px}.ed-meta>span:last-child{display:none}.public-site .ed-hero h1{margin-top:40px;font-size:clamp(39px,7vw,65px)}.ed-hero-bottom{align-items:start;flex-direction:column;gap:24px}.public-site .ed-hero-bottom p{font-size:15px;max-width:530px}.ed-signature{margin-top:40px}.public-site .ed-section{grid-template-columns:1fr;gap:24px;padding:45px 0}.public-site .ed-index{margin:0}.public-site .ed-section h2{font-size:36px}.ed-about{gap:24px}.ed-directory{gap:20px}.ed-directory>span{width:100%}}
 @media(max-width:500px){.public-site .ed-hero h1{font-size:clamp(36px,9.1vw,46px);letter-spacing:-.055em;line-height:1.18;margin-bottom:26px}.public-site .ed-hero-bottom p{font-size:14px}.ed-signature>span{font-size:clamp(80px,22vw,115px)}.ed-signature>.brand-mark{width:40px;height:40px;margin-left:15px}.ed-signature{padding-bottom:25px}.public-site .ed-section h2,.public-site .ed-contact h2{font-size:31px}.ed-about{grid-template-columns:1fr;gap:0}.public-site .ed-service{grid-template-columns:22px minmax(0,1fr) 17px;gap:8px 12px;padding:23px 0}.public-site .ed-service h3{font-size:20px}.public-site .ed-service p{grid-column:2;grid-row:2;font-size:12px}.ed-service>svg{grid-column:3;grid-row:1}.ed-deliverables{grid-template-columns:1fr;margin-top:20px}.ed-process{grid-template-columns:1fr;gap:12px}.ed-process li{display:grid;grid-template-columns:25px 1fr;gap:4px 12px;border-top:1px solid var(--line);padding-top:20px}.ed-process li>span{padding-top:5px}.public-site .ed-process h3{margin:0 0 8px}.public-site .ed-process p{grid-column:2;margin:0 0 10px}.public-site .ed-primary{font-size:12px;padding:15px 18px;max-width:100%}.ed-directory{align-items:start;flex-direction:column}.public-site .ed-email{font-size:13px}.public-site .ed-contact{padding-bottom:45px}}
+
+.ed-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.public-site .ed-hero-actions .ed-community-link {
+  background: transparent;
+  color: var(--blue);
+  border-color: var(--blue);
+}
+.public-site .ed-hero-actions .ed-community-link:hover {
+  background: var(--blue);
+  color: var(--paper);
+}

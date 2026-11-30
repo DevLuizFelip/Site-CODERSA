@@ -18,6 +18,7 @@ test('homepage provides the services and CRM journey in initial HTML',async()=>{
  const html=await readFile('dist/index.html','utf8');
  for(const text of ['Software sob medida','Automação e integrações','Inteligência artificial','Avaliação de IA','CODERSA BLUEPRINT','Clareza para criar'])assert.ok(html.includes(text));
  assert.ok(html.includes(crmContactUrl));
+ assert.match(html, /class="ed-primary ed-community-link" href="\/community"[^>]*>Conheça a Codersa Community<\/a>/);
  assert.equal(contactPath('unknown'),crmContactUrl);
  assert.ok(contactPath('blueprint').includes('servico=blueprint'));
 });
